@@ -1,4 +1,4 @@
-Copyright (c) 2026 molekkrot
+Copyright (©) 2026 molekkrot
 
 All rights reserved.
 
